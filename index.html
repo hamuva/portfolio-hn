@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hamdha Niroz - Software Engineer Portfolio. BTEC HND Software Engineering Student and IT Instructor specializing in Java, JavaScript, and Web Development.">
+    <meta name="keywords" content="Hamdha Niroz, Software Engineer, IT Instructor, Web Developer, Portfolio, ESOFT University, Colombo, Sri Lanka">
+    <meta name="author" content="Hamdha Niroz">
+    <title>Hamdha Niroz | Software Engineer & IT Instructor</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="header">
+        <div class="nav-container container">
+            <a href="#" class="logo">Hamdha<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#why-hire" class="nav-link">Why Hire Me</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience-education" class="nav-link">Timeline</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Hamburger Menu for Mobile -->
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Open Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section section-padding" id="home">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to my Portfolio</span>
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Hamdha Niroz</span></h1>
+                    <h2 class="hero-role-wrapper">I am a <span class="typing-text" id="typing-text"></span><span class="typed-cursor">|</span></h2>
+                    <p class="hero-summary">
+                        Aspiring Software Engineer and IT Instructor skilled in web development, programming, and problem-solving. Passionate about creating innovative digital solutions and continuously learning new technologies.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                    </div>
+                </div>
+                <div class="hero-avatar-wrapper">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-frame">
+                        <img src="portfolio_avatar.png" alt="Hamdha Niroz Illustration" class="avatar-img">
+                    </div>
+                    <!-- Decorative floating widgets/tech badges -->
+                    <div class="floating-badge badge-1">
+                        <i class="fa-brands fa-js"></i>
+                        <span>JS</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-brands fa-java"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fa-solid fa-code"></i>
+                        <span>OOP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Hire Me Section -->
+        <section class="why-hire-section section-padding" id="why-hire">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Key Strengths</span>
+                    <h2 class="section-title">Why Hire Me?</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="why-hire-grid">
+                    <!-- Card 1 -->
+                    <div class="why-card scroll-reveal">
+                        <div class="why-card-icon-wrapper purple-bg">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h3>IT Teaching Experience</h3>
+                        <p>Currently serving as an IT Instructor. Teaching ICT to Grades 4–11 sharpens my capability to explain complex concepts simply, demonstrates reliable leadership, and proves solid public communication skills.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="why-card scroll-reveal">
+                        <div class="why-card-icon-wrapper pink-bg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Rigorous Technical Training</h3>
+                        <p>Pursuing a BTEC HND in Software Engineering at ESOFT University. Built strong structural foundations in OOP, SDLC, database design, and key information systems frameworks (ISO standards).</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="why-card scroll-reveal">
+                        <div class="why-card-icon-wrapper purple-pink-bg">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Multi-Language Versatility</h3>
+                        <p>Proficient across multiple languages and modern environments—including Java, C#, PHP, Python, and Javascript. Adept at building responsive frontends and reliable backends.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Creative Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Velvet Vogue -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-placeholder">
+                                <i class="fa-solid fa-bag-shopping project-placeholder-icon"></i>
+                                <span class="project-tag">E-Commerce</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Velvet Vogue</h3>
+                            <p class="project-description">
+                                A premium, fully responsive e-commerce platform designed for clothing retail. It prioritizes user-friendly UI/UX layouts, intuitive product catalog displays, smooth filter navigations, and interactive shopping cart management.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">JavaScript</span>
+                                <span class="badge">Responsive UI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: EduCode Tracker -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-placeholder secondary-gradient">
+                                <i class="fa-solid fa-chalkboard project-placeholder-icon"></i>
+                                <span class="project-tag">Education Portal</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">EduCode Progress Tracker</h3>
+                            <p class="project-description">
+                                A customized dashboard utility built for tracking student progress in programming curricula. Developed to automate grading, visualize learning speed, and display coding achievements in a clean dashboard interface.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Java</span>
+                                <span class="badge">MySQL</span>
+                                <span class="badge">JDBC</span>
+                                <span class="badge">OOP Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Proficiency & Stack</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Skills Navigation Tabs -->
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-target="#languages-skills">Languages & Tech</button>
+                    <button class="tab-btn" data-target="#tools-skills">Tools & Software</button>
+                    <button class="tab-btn" data-target="#concepts-skills">Concepts & Soft Skills</button>
+                </div>
+
+                <div class="tab-content-wrapper">
+                    <!-- Tab 1: Languages & Tech -->
+                    <div class="tab-content active" id="languages-skills">
+                        <div class="skills-grid">
+                            <!-- Skill Group 1: Programming Languages -->
+                            <div class="skill-group">
+                                <h3>Programming Languages</h3>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>Java</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="85%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>JavaScript</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="80%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>Python</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="75%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>C#</span>
+                                        <span>70%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="70%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>PHP</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="65%"><span class="progress-bar"></span></div>
+                                </div>
+                            </div>
+
+                            <!-- Skill Group 2: Web & Databases -->
+                            <div class="skill-group">
+                                <h3>Web Technologies & Databases</h3>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>HTML5 / CSS3</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="90%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>MySQL</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="80%"><span class="progress-bar"></span></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-info">
+                                        <span>SQL Server</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-line" data-percent="75%"><span class="progress-bar"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Tools & Software -->
+                    <div class="tab-content" id="tools-skills">
+                        <div class="tools-grid-layout">
+                            <div class="tool-category">
+                                <h4>Development & DB Tools</h4>
+                                <div class="tags-container">
+                                    <span class="tag-badge"><i class="fa-solid fa-code"></i> VS Code</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-terminal"></i> Visual Studio</span>
+                                    <span class="tag-badge"><i class="fa-brands fa-github"></i> GitHub</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-server"></i> XAMPP</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-database"></i> MySQL Workbench</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-bug"></i> PyCharm</span>
+                                </div>
+                            </div>
+                            <div class="tool-category">
+                                <h4>Design & AI Assistant Tools</h4>
+                                <div class="tags-container">
+                                    <span class="tag-badge"><i class="fa-solid fa-palette"></i> Canva</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-image"></i> Adobe Photoshop</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> PicsArt</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-robot"></i> ChatGPT</span>
+                                    <span class="tag-badge"><i class="fa-solid fa-bolt"></i> GitHub Copilot</span>
+                                </div>
+                            </div>
+                            <div class="tool-category">
+                                <h4>Microsoft Office Productivity</h4>
+                                <div class="tags-container">
+                                    <span class="tag-badge"><i class="fa-regular fa-file-word"></i> MS Word</span>
+                                    <span class="tag-badge"><i class="fa-regular fa-file-excel"></i> MS Excel</span>
+                                    <span class="tag-badge"><i class="fa-regular fa-file-powerpoint"></i> MS PowerPoint</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: Concepts & Soft Skills -->
+                    <div class="tab-content" id="concepts-skills">
+                        <div class="concepts-grid">
+                            <div class="concept-column">
+                                <h4>Core Concepts</h4>
+                                <ul class="concept-list">
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>OOP:</strong> Robust object-oriented systems design.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>SDLC:</strong> Systems Development Life Cycle phases.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>Git:</strong> Branch management and version control.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>ISO 27001:</strong> Information Security Management systems.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>ISO 31000:</strong> Risk Management guidelines.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>ISO 22301:</strong> Business Continuity standards.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> <strong>Networking:</strong> IP configuration and topology routing.</li>
+                                </ul>
+                            </div>
+                            <div class="concept-column">
+                                <h4>Soft Skills</h4>
+                                <ul class="concept-list">
+                                    <li><i class="fa-solid fa-heart"></i> <strong>Communication:</strong> Explaining technical detail with high clarity.</li>
+                                    <li><i class="fa-solid fa-people-group"></i> <strong>Leadership:</strong> Classroom guidance and project execution.</li>
+                                    <li><i class="fa-solid fa-users"></i> <strong>Teamwork:</strong> Collaborating on software build challenges.</li>
+                                    <li><i class="fa-solid fa-lightbulb"></i> <strong>Problem Solving:</strong> Fixing bugs and debugging system logic.</li>
+                                    <li><i class="fa-solid fa-clock"></i> <strong>Time Management:</strong> Balancing HND coursework and teaching roles.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education (Timeline) -->
+        <section class="experience-education-section section-padding" id="experience-education">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Academic & Professional Journey</span>
+                    <h2 class="section-title">Experience & Education</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <!-- Experience timeline block -->
+                    <div class="timeline-block scroll-reveal">
+                        <div class="timeline-badge purple-glow-bg">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Feb 2024 – Apr 2026</span>
+                            <span class="timeline-type">Professional Experience</span>
+                            <h3>IT Instructor</h3>
+                            <h4 class="timeline-company">Wellington International, Colombo, Sri Lanka</h4>
+                            <ul class="timeline-details">
+                                <li>Instructed ICT curriculum modules for Grades 4 to 11, elevating overall grade averages by 25%.</li>
+                                <li>Guided young learners through fundamental programming algorithms, basic website building, and interactive OOP design.</li>
+                                <li>Developed custom teaching assets, worksheets, and online learning modules.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Education HND timeline block -->
+                    <div class="timeline-block scroll-reveal">
+                        <div class="timeline-badge pink-glow-bg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2025 – Present</span>
+                            <span class="timeline-type">Education</span>
+                            <h3>Pearson BTEC HND in Software Engineering</h3>
+                            <h4 class="timeline-company">ESOFT University, Colombo, Sri Lanka</h4>
+                            <p class="timeline-desc">
+                                Specialized in OOP, SDLC structures, web stack engineering, SQL database architecture, and advanced software architectures. Maintained high project marks and collaborative development skills.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education A-Level timeline block -->
+                    <div class="timeline-block scroll-reveal">
+                        <div class="timeline-badge purple-glow-bg">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Secondary Schooling</span>
+                            <span class="timeline-type">Education</span>
+                            <h3>G.C.E. Advanced Level</h3>
+                            <h4 class="timeline-company">Physical Science Stream</h4>
+                            <p class="timeline-desc">
+                                Academic stream concentrating on Physics, Combined Mathematics, and Information Technology. Developed strong logical reasoning and quantitative analysis capabilities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Languages Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-info scroll-reveal">
+                        <span class="section-subtitle">Who I Am</span>
+                        <h2 class="section-title">About Me</h2>
+                        <div class="title-underline align-left"></div>
+                        <p class="about-text">
+                            Hello! I am <strong>Hamdha Niroz</strong>, an enthusiastic BTEC HND Software Engineering student and IT Instructor based in the vibrant city of Colombo, Sri Lanka. My unique professional journey bridges the gap between writing clean, logical code and educating future tech pioneers.
+                        </p>
+                        <p class="about-text">
+                            Teaching ICT for Grades 4-11 has given me massive advantages in communication, patience, and leadership. Translating complex software and database principles into lessons kids love has cemented my understanding of concepts like OOP and SDLC. I am now looking to expand my horizons and contribute as a Software Engineering Intern within an innovative tech team.
+                        </p>
+                    </div>
+
+                    <div class="about-extra scroll-reveal">
+                        <div class="languages-card">
+                            <h3><i class="fa-solid fa-language"></i> Languages Profile</h3>
+                            <div class="language-bar">
+                                <div class="lang-info">
+                                    <span>English</span>
+                                    <span>Fluent</span>
+                                </div>
+                                <div class="lang-progress"><span class="lang-fill lang-english"></span></div>
+                            </div>
+                            <div class="language-bar">
+                                <div class="lang-info">
+                                    <span>Sinhala</span>
+                                    <span>Fluent</span>
+                                </div>
+                                <div class="lang-progress"><span class="lang-fill lang-sinhala"></span></div>
+                            </div>
+                            <div class="language-bar">
+                                <div class="lang-info">
+                                    <span>Tamil</span>
+                                    <span>Conversational</span>
+                                </div>
+                                <div class="lang-progress"><span class="lang-fill lang-tamil"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Details -->
+                    <div class="contact-details scroll-reveal">
+                        <h3>Connect with Me</h3>
+                        <p>Feel free to reach out for internship opportunities, teaching consultations, or software collaborations.</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:hamdha.niroz@example.com">hamdhaniroz.official@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+94771234567">+94 76 388 1589</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Colombo, Sri Lanka</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/hamdha-niroz-b53b96323/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Hamdha Niroz. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
